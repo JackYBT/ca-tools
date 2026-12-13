@@ -1,0 +1,2 @@
+t,v,k,N,file,source_detail,construction,builds_on,credit,notes
+8,2,15,1022,CA_1022_8_15_2.txt,https://github.com/JackYBT/improved-math-records/blob/6df0b33fb0c1bc0345549a9c9cbfd3756820d076/covering-arrays/t8_v2/t8_k15_v2.txt (found 2026-12-12 by Claude (Anthropic)),"simulated annealing (own program) from scratch (random start), no base array",sa-cgmc2003,"Jack Yuan, with Claude (Anthropic)",
