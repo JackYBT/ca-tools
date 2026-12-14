@@ -1,0 +1,235 @@
+{
+ "CA_189819_4_43_15.txt": {
+  "case": "t4_k43_v15",
+  "N": 189819,
+  "steps": [
+   [
+    "fps",
+    "records/t4_k43_v15.parent.fps"
+   ],
+   [
+    "prune_constants",
+    4,
+    43,
+    15
+   ]
+  ]
+ },
+ "CA_2032_5_12_4.txt": {
+  "case": "t5_k12_v4",
+  "N": 2032,
+  "steps": [
+   [
+    "shared",
+    "records/t5_k12_v4.matrix"
+   ]
+  ]
+ },
+ "CA_2944_5_15_4.txt": {
+  "case": "t5_k15_v4",
+  "N": 2944,
+  "steps": [
+   [
+    "shared",
+    "records/t5_k15_v4.matrix"
+   ]
+  ]
+ },
+ "CA_3040_5_16_4.txt": {
+  "case": "t5_k16_v4",
+  "N": 3040,
+  "steps": [
+   [
+    "graph",
+    "records/t5_k16_v4.state"
+   ]
+  ]
+ },
+ "CA_4048_5_20_4.txt": {
+  "case": "t5_k20_v4",
+  "N": 4048,
+  "steps": [
+   [
+    "shared",
+    "records/t5_k20_v4.matrix"
+   ]
+  ]
+ },
+ "CA_4060_5_21_4.txt": {
+  "case": "t5_k21_v4",
+  "N": 4060,
+  "steps": [
+   [
+    "graph",
+    "records/t5_k21_v4.state"
+   ]
+  ]
+ },
+ "CA_4084_5_22_4.txt": {
+  "case": "t5_k22_v4",
+  "N": 4084,
+  "steps": [
+   [
+    "align_tree",
+    "CPHF_4_22_4_5_00b8386f.txt",
+    5,
+    4
+   ]
+  ]
+ },
+ "CA_9325_5_18_5.txt": {
+  "case": "t5_k18_v5",
+  "N": 9325,
+  "steps": [
+   [
+    "shared",
+    "records/t5_k18_v5.matrix"
+   ]
+  ]
+ },
+ "CA_50323_5_23_7.txt": {
+  "case": "t5_k23_v7",
+  "N": 50323,
+  "steps": [
+   [
+    "joint",
+    "records/t5_k23_v7.state"
+   ]
+  ]
+ },
+ "CA_97280_5_24_8.txt": {
+  "case": "t5_k24_v8",
+  "N": 97280,
+  "steps": [
+   [
+    "joint",
+    "records/t5_k24_v8.state"
+   ]
+  ]
+ },
+ "CA_98176_5_26_8.txt": {
+  "case": "t5_k26_v8",
+  "N": 98176,
+  "steps": [
+   [
+    "joint",
+    "records/t5_k26_v8.state"
+   ]
+  ]
+ },
+ "CA_130880_5_36_8.txt": {
+  "case": "t5_k36_v8",
+  "N": 130880,
+  "steps": [
+   [
+    "shared",
+    "records/t5_k36_v8.matrix"
+   ]
+  ]
+ },
+ "CA_131048_5_37_8.txt": {
+  "case": "t5_k37_v8",
+  "N": 131048,
+  "steps": [
+   [
+    "affine",
+    5,
+    8,
+    4,
+    "records/t5_k37_v8.state"
+   ]
+  ]
+ },
+ "CA_176985_5_27_9.txt": {
+  "case": "t5_k27_v9",
+  "N": 176985,
+  "steps": [
+   [
+    "joint",
+    "records/t5_k27_v9.state"
+   ]
+  ]
+ },
+ "CA_1449_6_13_3.txt": {
+  "case": "t6_k13_v3",
+  "N": 1449,
+  "steps": [
+   [
+    "align2",
+    "CPHF_2_13_3_6_1efc6857.txt",
+    6,
+    3
+   ]
+  ]
+ },
+ "CA_8128_6_12_4.txt": {
+  "case": "t6_k12_v4",
+  "N": 8128,
+  "steps": [
+   [
+    "shared",
+    "records/t6_k12_v4.matrix"
+   ]
+  ]
+ },
+ "CA_12160_6_14_4.txt": {
+  "case": "t6_k14_v4",
+  "N": 12160,
+  "steps": [
+   [
+    "shared",
+    "records/t6_k14_v4.matrix"
+   ]
+  ]
+ },
+ "CA_16192_6_17_4.txt": {
+  "case": "t6_k17_v4",
+  "N": 16192,
+  "steps": [
+   [
+    "shared",
+    "records/t6_k17_v4.matrix"
+   ]
+  ]
+ },
+ "CA_16336_6_18_4.txt": {
+  "case": "t6_k18_v4",
+  "N": 16336,
+  "steps": [
+   [
+    "joint",
+    "records/t6_k18_v4.state"
+   ]
+  ]
+ },
+ "CA_20416_6_22_4.txt": {
+  "case": "t6_k22_v4",
+  "N": 20416,
+  "steps": [
+   [
+    "joint",
+    "records/t6_k22_v4.state"
+   ]
+  ]
+ },
+ "CA_26163_6_29_4.txt": {
+  "case": "t6_k29_v4",
+  "N": 26163,
+  "steps": [
+   [
+    "fps",
+    "records/t6_k29_v4.fps"
+   ]
+  ]
+ },
+ "CA_46625_6_16_5.txt": {
+  "case": "t6_k16_v5",
+  "N": 46625,
+  "steps": [
+   [
+    "joint",
+    "records/t6_k16_v5.state"
+   ]
+  ]
+ }
+}
