@@ -1,0 +1,749 @@
+{
+ "CA_976_4_28_4.txt": {
+  "case": "t4_k28_v4",
+  "N": 976,
+  "steps": [
+   [
+    "graph",
+    "records/t4_k28_v4.state"
+   ]
+  ]
+ },
+ "CA_988_4_30_4.txt": {
+  "case": "t4_k30_v4",
+  "N": 988,
+  "steps": [
+   [
+    "graph",
+    "records/t4_k30_v4.state"
+   ]
+  ]
+ },
+ "CA_1516_4_73_4.txt": {
+  "case": "t4_k73_v4",
+  "N": 1516,
+  "steps": [
+   [
+    "joint",
+    "records/t4_k73_v4.state"
+   ]
+  ]
+ },
+ "CA_1786_4_119_4.txt": {
+  "case": "t4_k119_v4",
+  "N": 1786,
+  "steps": [
+   [
+    "fps",
+    "records/t4_k119_v4.fps"
+   ]
+  ]
+ },
+ "CA_1838_4_120_4.txt": {
+  "case": "t4_k120_v4",
+  "N": 1838,
+  "steps": [
+   [
+    "fps",
+    "records/t4_k120_v4.fps"
+   ]
+  ]
+ },
+ "CA_1825_4_23_5.txt": {
+  "case": "t4_k23_v5",
+  "N": 1825,
+  "steps": [
+   [
+    "graph",
+    "records/t4_k23_v5.state"
+   ]
+  ]
+ },
+ "CA_2425_4_37_5.txt": {
+  "case": "t4_k37_v5",
+  "N": 2425,
+  "steps": [
+   [
+    "graph",
+    "records/t4_k37_v5.state"
+   ]
+  ]
+ },
+ "CA_2445_4_38_5.txt": {
+  "case": "t4_k38_v5",
+  "N": 2445,
+  "steps": [
+   [
+    "graph",
+    "records/t4_k38_v5.state"
+   ]
+  ]
+ },
+ "CA_3065_4_68_5.txt": {
+  "case": "t4_k68_v5",
+  "N": 3065,
+  "steps": [
+   [
+    "graph",
+    "records/t4_k68_v5.state"
+   ]
+  ]
+ },
+ "CA_3665_4_102_5.txt": {
+  "case": "t4_k102_v5",
+  "N": 3665,
+  "steps": [
+   [
+    "graph",
+    "records/t4_k102_v5.state"
+   ]
+  ]
+ },
+ "CA_4035_4_132_5.txt": {
+  "case": "t4_k132_v5",
+  "N": 4035,
+  "steps": [
+   [
+    "fps",
+    "records/t4_k132_v5.parent.fps"
+   ],
+   [
+    "prune_patch",
+    4,
+    132,
+    5,
+    8024934
+   ]
+  ]
+ },
+ "CA_9581_4_76_6.txt": {
+  "case": "t4_k76_v6",
+  "N": 9581,
+  "steps": [
+   [
+    "v7",
+    "records/t4_k76_v7.cphf",
+    6
+   ],
+   [
+    "prune_redundant",
+    4,
+    76,
+    6
+   ]
+  ]
+ },
+ "CA_10185_4_77_6.txt": {
+  "case": "t4_k77_v6",
+  "N": 10185,
+  "steps": [
+   [
+    "fps",
+    "records/t4_k77_v6.parent.fps"
+   ],
+   [
+    "prune_constants",
+    4,
+    77,
+    6
+   ]
+  ]
+ },
+ "CA_10204_4_78_6.txt": {
+  "case": "t4_k78_v6",
+  "N": 10204,
+  "steps": [
+   [
+    "fps",
+    "records/t4_k78_v6.parent.fps"
+   ],
+   [
+    "prune_constants",
+    4,
+    78,
+    6
+   ]
+  ]
+ },
+ "CA_10228_4_79_6.txt": {
+  "case": "t4_k79_v6",
+  "N": 10228,
+  "steps": [
+   [
+    "fps",
+    "records/t4_k79_v6.parent.fps"
+   ],
+   [
+    "prune_constants",
+    4,
+    79,
+    6
+   ]
+  ]
+ },
+ "CA_10264_4_80_6.txt": {
+  "case": "t4_k80_v6",
+  "N": 10264,
+  "steps": [
+   [
+    "fps",
+    "records/t4_k80_v6.parent.fps"
+   ],
+   [
+    "prune_constants",
+    4,
+    80,
+    6
+   ]
+  ]
+ },
+ "CA_10320_4_81_6.txt": {
+  "case": "t4_k81_v6",
+  "N": 10320,
+  "steps": [
+   [
+    "fps",
+    "records/t4_k81_v6.parent.fps"
+   ],
+   [
+    "prune_constants",
+    4,
+    81,
+    6
+   ]
+  ]
+ },
+ "CA_10347_4_82_6.txt": {
+  "case": "t4_k82_v6",
+  "N": 10347,
+  "steps": [
+   [
+    "fps",
+    "records/t4_k82_v6.parent.fps"
+   ],
+   [
+    "prune_constants",
+    4,
+    82,
+    6
+   ]
+  ]
+ },
+ "CA_10401_4_83_6.txt": {
+  "case": "t4_k83_v6",
+  "N": 10401,
+  "steps": [
+   [
+    "fps",
+    "records/t4_k83_v6.parent.fps"
+   ],
+   [
+    "prune_constants",
+    4,
+    83,
+    6
+   ]
+  ]
+ },
+ "CA_10456_4_84_6.txt": {
+  "case": "t4_k84_v6",
+  "N": 10456,
+  "steps": [
+   [
+    "fps",
+    "records/t4_k84_v6.parent.fps"
+   ],
+   [
+    "prune_constants",
+    4,
+    84,
+    6
+   ]
+  ]
+ },
+ "CA_10496_4_85_6.txt": {
+  "case": "t4_k85_v6",
+  "N": 10496,
+  "steps": [
+   [
+    "fps",
+    "records/t4_k85_v6.parent.fps"
+   ],
+   [
+    "prune_constants",
+    4,
+    85,
+    6
+   ]
+  ]
+ },
+ "CA_10531_4_86_6.txt": {
+  "case": "t4_k86_v6",
+  "N": 10531,
+  "steps": [
+   [
+    "fps",
+    "records/t4_k86_v6.parent.fps"
+   ],
+   [
+    "prune_constants",
+    4,
+    86,
+    6
+   ]
+  ]
+ },
+ "CA_10565_4_87_6.txt": {
+  "case": "t4_k87_v6",
+  "N": 10565,
+  "steps": [
+   [
+    "fps",
+    "records/t4_k87_v6.parent.fps"
+   ],
+   [
+    "prune_constants",
+    4,
+    87,
+    6
+   ]
+  ]
+ },
+ "CA_10624_4_88_6.txt": {
+  "case": "t4_k88_v6",
+  "N": 10624,
+  "steps": [
+   [
+    "fps",
+    "records/t4_k88_v6.parent.fps"
+   ],
+   [
+    "prune_constants",
+    4,
+    88,
+    6
+   ]
+  ]
+ },
+ "CA_10667_4_89_6.txt": {
+  "case": "t4_k89_v6",
+  "N": 10667,
+  "steps": [
+   [
+    "fps",
+    "records/t4_k89_v6.parent.fps"
+   ],
+   [
+    "prune_constants",
+    4,
+    89,
+    6
+   ]
+  ]
+ },
+ "CA_10712_4_90_6.txt": {
+  "case": "t4_k90_v6",
+  "N": 10712,
+  "steps": [
+   [
+    "fps",
+    "records/t4_k90_v6.parent.fps"
+   ],
+   [
+    "prune_constants",
+    4,
+    90,
+    6
+   ]
+  ]
+ },
+ "CA_11976_4_125_6.txt": {
+  "case": "t4_k125_v6",
+  "N": 11976,
+  "steps": [
+   [
+    "v7",
+    "records/t4_k125_v7.cphf",
+    6
+   ]
+  ]
+ },
+ "CA_12160_4_35_8.txt": {
+  "case": "t4_k35_v8",
+  "N": 12160,
+  "steps": [
+   [
+    "graph",
+    "records/t4_k35_v8.state"
+   ]
+  ]
+ },
+ "CA_12272_4_74_8.txt": {
+  "case": "t4_k74_v8",
+  "N": 12272,
+  "steps": [
+   [
+    "affine",
+    4,
+    8,
+    3,
+    "records/t4_k74_v8.state"
+   ]
+  ]
+ },
+ "CA_19521_4_40_9.txt": {
+  "case": "t4_k40_v9",
+  "N": 19521,
+  "steps": [
+   [
+    "graph",
+    "records/t4_k40_v9.state"
+   ]
+  ]
+ },
+ "CA_19593_4_45_9.txt": {
+  "case": "t4_k45_v9",
+  "N": 19593,
+  "steps": [
+   [
+    "graph",
+    "records/t4_k45_v9.state"
+   ]
+  ]
+ },
+ "CA_26073_4_85_9.txt": {
+  "case": "t4_k85_v9",
+  "N": 26073,
+  "steps": [
+   [
+    "graph",
+    "records/t4_k89_v9.state"
+   ],
+   [
+    "closure",
+    9,
+    85
+   ]
+  ]
+ },
+ "CA_37260_4_30_10.txt": {
+  "case": "t4_k30_v10",
+  "N": 37260,
+  "steps": [
+   [
+    "fps",
+    "records/t4_k30_v10.parent.fps"
+   ],
+   [
+    "prune_constants",
+    4,
+    30,
+    10
+   ]
+  ]
+ },
+ "CA_37722_4_31_10.txt": {
+  "case": "t4_k31_v10",
+  "N": 37722,
+  "steps": [
+   [
+    "fps",
+    "records/t4_k31_v10.parent.fps"
+   ],
+   [
+    "prune_constants",
+    4,
+    31,
+    10
+   ]
+  ]
+ },
+ "CA_38385_4_32_10.txt": {
+  "case": "t4_k32_v10",
+  "N": 38385,
+  "steps": [
+   [
+    "fps",
+    "records/t4_k32_v10.parent.fps"
+   ],
+   [
+    "prune_constants",
+    4,
+    32,
+    10
+   ]
+  ]
+ },
+ "CA_39162_4_33_10.txt": {
+  "case": "t4_k33_v10",
+  "N": 39162,
+  "steps": [
+   [
+    "fps",
+    "records/t4_k33_v10.parent.fps"
+   ],
+   [
+    "prune_constants",
+    4,
+    33,
+    10
+   ]
+  ]
+ },
+ "CA_40098_4_34_10.txt": {
+  "case": "t4_k34_v10",
+  "N": 40098,
+  "steps": [
+   [
+    "fps",
+    "records/t4_k34_v10.parent.fps"
+   ],
+   [
+    "prune_constants",
+    4,
+    34,
+    10
+   ]
+  ]
+ },
+ "CA_40520_4_35_10.txt": {
+  "case": "t4_k35_v10",
+  "N": 40520,
+  "steps": [
+   [
+    "fps",
+    "records/t4_k35_v10.parent.fps.xz"
+   ],
+   [
+    "prune_constants",
+    4,
+    35,
+    10
+   ]
+  ]
+ },
+ "CA_41932_4_36_10.txt": {
+  "case": "t4_k36_v10",
+  "N": 41932,
+  "steps": [
+   [
+    "fps",
+    "records/t4_k36_v10.parent.fps"
+   ],
+   [
+    "prune_constants",
+    4,
+    36,
+    10
+   ]
+  ]
+ },
+ "CA_43790_4_48_10.txt": {
+  "case": "t4_k48_v10",
+  "N": 43790,
+  "steps": [
+   [
+    "graph",
+    "records/t4_k49_v11.state"
+   ],
+   [
+    "closure",
+    10,
+    48
+   ]
+  ]
+ },
+ "CA_43791_4_56_11.txt": {
+  "case": "t4_k56_v11",
+  "N": 43791,
+  "steps": [
+   [
+    "graph",
+    "records/t4_k56_v11.state"
+   ]
+  ]
+ },
+ "CA_57107_4_34_12.txt": {
+  "case": "t4_k34_v12",
+  "N": 57107,
+  "steps": [
+   [
+    "pgselect",
+    "records/pg_q13_k34.json"
+   ],
+   [
+    "fusezero",
+    12
+   ]
+  ]
+ },
+ "CA_74417_4_35_12.txt": {
+  "case": "t4_k35_v12",
+  "N": 74417,
+  "steps": [
+   [
+    "fps",
+    "records/t4_k35_v12.parent.fps"
+   ],
+   [
+    "prune_constants",
+    4,
+    35,
+    12
+   ]
+  ]
+ },
+ "CA_75961_4_36_12.txt": {
+  "case": "t4_k36_v12",
+  "N": 75961,
+  "steps": [
+   [
+    "fps",
+    "records/t4_k36_v12.parent.fps"
+   ],
+   [
+    "prune_constants",
+    4,
+    36,
+    12
+   ]
+  ]
+ },
+ "CA_77700_4_37_12.txt": {
+  "case": "t4_k37_v12",
+  "N": 77700,
+  "steps": [
+   [
+    "fps",
+    "records/t4_k37_v12.parent.fps"
+   ],
+   [
+    "prune_constants",
+    4,
+    37,
+    12
+   ]
+  ]
+ },
+ "CA_79546_4_38_12.txt": {
+  "case": "t4_k38_v12",
+  "N": 79546,
+  "steps": [
+   [
+    "fps",
+    "records/t4_k38_v12.parent.fps"
+   ],
+   [
+    "prune_constants",
+    4,
+    38,
+    12
+   ]
+  ]
+ },
+ "CA_81545_4_39_12.txt": {
+  "case": "t4_k39_v12",
+  "N": 81545,
+  "steps": [
+   [
+    "fps",
+    "records/t4_k39_v12.parent.fps"
+   ],
+   [
+    "prune_constants",
+    4,
+    39,
+    12
+   ]
+  ]
+ },
+ "CA_57109_4_34_13.txt": {
+  "case": "t4_k34_v13",
+  "N": 57109,
+  "steps": [
+   [
+    "pgselect",
+    "records/pg_q13_k34.json"
+   ]
+  ]
+ },
+ "CA_85501_4_64_13.txt": {
+  "case": "t4_k64_v13",
+  "N": 85501,
+  "steps": [
+   [
+    "graph",
+    "records/t4_k67_v13.state"
+   ],
+   [
+    "closure",
+    13,
+    64
+   ]
+  ]
+ },
+ "CA_179109_4_38_15.txt": {
+  "case": "t4_k38_v15",
+  "N": 179109,
+  "steps": [
+   [
+    "fps",
+    "records/t4_k38_v15.parent.fps"
+   ],
+   [
+    "prune_constants",
+    4,
+    38,
+    15
+   ]
+  ]
+ },
+ "CA_181516_4_39_15.txt": {
+  "case": "t4_k39_v15",
+  "N": 181516,
+  "steps": [
+   [
+    "fps",
+    "records/t4_k39_v15.parent.fps"
+   ],
+   [
+    "prune_constants",
+    4,
+    39,
+    15
+   ]
+  ]
+ },
+ "CA_183525_4_40_15.txt": {
+  "case": "t4_k40_v15",
+  "N": 183525,
+  "steps": [
+   [
+    "fps",
+    "records/t4_k40_v15.parent.fps"
+   ],
+   [
+    "prune_constants",
+    4,
+    40,
+    15
+   ]
+  ]
+ },
+ "CA_184657_4_42_15.txt": {
+  "case": "t4_k42_v15",
+  "N": 184657,
+  "steps": [
+   [
+    "fps",
+    "records/t4_k42_v15.parent.fps.xz"
+   ],
+   [
+    "prune_constants",
+    4,
+    42,
+    15
+   ]
+  ]
+ }
+}
