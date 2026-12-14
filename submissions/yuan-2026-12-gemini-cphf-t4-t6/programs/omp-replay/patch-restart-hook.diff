@@ -1,0 +1,10 @@
+--- programs/fuse_patch_staircase.cpp
++++ programs/fuse_patch_staircase.cpp (patch-restart hook)
+@@ -383,6 +383,7 @@
+     std::atomic<int> best_sz(1000000000);
+     #pragma omp parallel for schedule(dynamic, 1) num_threads(threads)
+     for (int rst = 0; rst < n_restarts; ++rst) {
++        { const char* e = getenv("EMU_PATCH_RST"); if (e && atoi(e) != rst) continue; }
+         RNG rng(seed + (uint64_t)rst * 999983ULL + 17ULL);
+         std::vector<std::vector<uint8_t>> need(U, std::vector<uint8_t>(qt, 0));
+         std::vector<std::vector<uint32_t>> rem_list = miss_tups;
