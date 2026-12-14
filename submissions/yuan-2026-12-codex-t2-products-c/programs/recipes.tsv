@@ -1,0 +1,132 @@
+# slug	file	arguments of programs/build.py (rebuilds the file exactly; see HOW.md)
+yuan-2026-12-codex-t2-products-a	CA_38_2_6084_3.txt	pca 3 CA_18_2_52_3.txt 8-10 CA_23_2_138_3.txt 19-21 6084
+yuan-2026-12-codex-t2-products-a	CA_41_2_12897_3.txt	pca 3 CA_23_2_138_3.txt 19-21 CA_21_2_96_3.txt 18-20 12897
+yuan-2026-12-codex-t2-products-a	CA_67_2_225_5.txt	pca 5 CA_25_2_6_5.txt 0-4 CA_47_2_39_5.txt 10-14 225
+yuan-2026-12-codex-t2-products-a	CA_68_2_230_5.txt	pca 5 CA_25_2_6_5.txt 0-4 CA_48_2_40_5.txt 10-14 230
+yuan-2026-12-codex-t2-products-a	CA_73_2_313_5.txt	pca 5 CA_25_2_6_5.txt 0-4 CA_53_2_54_5.txt 0-4 313
+yuan-2026-12-codex-t2-products-a	CA_74_2_320_5.txt	pca 5 CA_25_2_6_5.txt 0-4 CA_54_2_55_5.txt 10-14 320
+yuan-2026-12-codex-t2-products-a	CA_87_2_1320_5.txt	pca 5 CA_45_2_35_5.txt 0-4 CA_47_2_39_5.txt 10-14 1320
+yuan-2026-12-codex-t2-products-a	CA_88_2_1350_5.txt	pca 5 CA_46_2_36_5.txt 0-4 CA_47_2_39_5.txt 10-14 1350
+yuan-2026-12-codex-t2-products-a	CA_93_2_1835_5.txt	pca 5 CA_53_2_54_5.txt 0-4 CA_45_2_35_5.txt 0-4 1835
+yuan-2026-12-codex-t2-products-a	CA_141_2_546_7.txt	pca 7 CA_49_2_8_7.txt 0-6 CA_99_2_70_7.txt 6-12 546
+yuan-2026-12-codex-t2-products-a	CA_142_2_554_7.txt	pca 7 CA_49_2_8_7.txt 0-6 CA_100_2_71_7.txt 8,2,39,14,20,33,45 554
+yuan-2026-12-codex-t2-products-a	CA_145_2_640_7.txt	pca 7 CA_103_2_82_7.txt 0-6 CA_49_2_8_7.txt 0-6 640
+yuan-2026-12-codex-t2-products-a	CA_146_2_658_7.txt	pca 7 CA_104_2_84_7.txt 7-13 CA_49_2_8_7.txt 0-6 658
+yuan-2026-12-codex-t2-products-a	CA_147_2_672_7.txt	pca 7 CA_49_2_8_7.txt 0-6 CA_105_2_86_7.txt 7-13 672
+yuan-2026-12-codex-t2-products-a	CA_148_2_679_7.txt	pca 7 CA_49_2_8_7.txt 0-6 CA_106_2_87_7.txt 7-13 679
+yuan-2026-12-codex-t2-products-a	CA_150_2_693_7.txt	pca 7 CA_49_2_8_7.txt 0-6 CA_108_2_89_7.txt 14-20 693
+yuan-2026-12-codex-t2-products-a	CA_151_2_711_7.txt	pca 7 CA_49_2_8_7.txt 0-6 CA_109_2_91_7.txt 0-6 711
+yuan-2026-12-codex-t2-products-a	CA_152_2_750_7.txt	pca 7 CA_49_2_8_7.txt 0-6 CA_110_2_96_7.txt 0-6 750
+yuan-2026-12-codex-t2-products-a	CA_153_2_756_7.txt	pca 7 CA_49_2_8_7.txt 0-6 CA_111_2_97_7.txt 7-13 756
+yuan-2026-12-codex-t2-products-a	CA_154_2_777_7.txt	pca 7 CA_49_2_8_7.txt 0-6 CA_112_2_100_7.txt 7-13 777
+yuan-2026-12-codex-t2-products-a	CA_156_2_816_7.txt	pca 7 CA_49_2_8_7.txt 0-6 CA_114_2_105_7.txt 0,71,111,95,103,87,79 816
+yuan-2026-12-codex-t2-products-a	CA_157_2_845_7.txt	pca 7 CA_115_2_109_7.txt 6,32,23,50,59,41,14 CA_49_2_8_7.txt 0-6 845
+yuan-2026-12-codex-t2-products-a	CA_159_2_859_7.txt	pca 7 CA_49_2_8_7.txt 0-6 CA_117_2_111_7.txt 6,34,7,16,52,25,43 859
+yuan-2026-12-codex-t2-products-a	CA_163_2_1000_7.txt	pca 7 CA_49_2_8_7.txt 0-6 CA_121_2_128_7.txt 0-6 1000
+yuan-2026-12-codex-t2-products-a	CA_175_2_3956_7.txt	pca 7 CA_49_2_8_7.txt 0-6 CA_133_2_502_7.txt 28-34 3956
+yuan-2026-12-codex-t2-products-a	CA_176_2_3976_7.txt	pca 7 CA_49_2_8_7.txt 0-6 CA_134_2_504_7.txt 21-27 3976
+yuan-2026-12-codex-t2-products-a	CA_178_2_4116_7.txt	pca 7 CA_49_2_8_7.txt 0-6 CA_136_2_524_7.txt 21-27 4116
+yuan-2026-12-codex-t2-products-a	CA_181_2_4195_7.txt	pca 7 CA_49_2_8_7.txt 0-6 CA_139_2_535_7.txt 28-34 4195
+yuan-2026-12-codex-t2-products-a	CA_182_2_4200_7.txt	pca 7 CA_94_2_65_7.txt 49-55 CA_95_2_66_7.txt 49-55 4200
+yuan-2026-12-codex-t2-products-a	CA_183_2_4312_7.txt	pca 7 CA_99_2_70_7.txt 6-12 CA_91_2_63_7.txt 0-6 4312
+yuan-2026-12-codex-t2-products-a	CA_184_2_4375_7.txt	pca 7 CA_91_2_63_7.txt 0-6 CA_100_2_71_7.txt 8,2,39,14,20,33,45 4375
+yuan-2026-12-codex-t2-products-a	CA_185_2_4480_7.txt	pca 7 CA_49_2_8_7.txt 0-6 CA_143_2_568_7.txt 66-72 4480
+yuan-2026-12-codex-t2-products-a	CA_187_2_5054_7.txt	pca 7 CA_103_2_82_7.txt 0-6 CA_91_2_63_7.txt 0-6 5054
+yuan-2026-12-codex-t2-products-a	CA_188_2_5194_7.txt	pca 7 CA_104_2_84_7.txt 7-13 CA_91_2_63_7.txt 0-6 5194
+yuan-2026-12-codex-t2-products-a	CA_189_2_5306_7.txt	pca 7 CA_91_2_63_7.txt 0-6 CA_105_2_86_7.txt 7-13 5306
+yuan-2026-12-codex-t2-products-a	CA_190_2_5362_7.txt	pca 7 CA_91_2_63_7.txt 0-6 CA_106_2_87_7.txt 7-13 5362
+yuan-2026-12-codex-t2-products-a	CA_192_2_5474_7.txt	pca 7 CA_91_2_63_7.txt 0-6 CA_108_2_89_7.txt 14-20 5474
+yuan-2026-12-codex-t2-products-a	CA_193_2_5614_7.txt	pca 7 CA_91_2_63_7.txt 0-6 CA_109_2_91_7.txt 0-6 5614
+yuan-2026-12-codex-t2-products-a	CA_194_2_5922_7.txt	pca 7 CA_91_2_63_7.txt 0-6 CA_110_2_96_7.txt 0-6 5922
+yuan-2026-12-codex-t2-products-a	CA_195_2_5971_7.txt	pca 7 CA_91_2_63_7.txt 0-6 CA_111_2_97_7.txt 7-13 5971
+yuan-2026-12-codex-t2-products-a	CA_196_2_6139_7.txt	pca 7 CA_91_2_63_7.txt 0-6 CA_112_2_100_7.txt 7-13 6139
+yuan-2026-12-codex-t2-products-a	CA_198_2_6398_7.txt	pca 7 CA_91_2_63_7.txt 0-6 CA_114_2_105_7.txt 0-6 6398
+yuan-2026-12-codex-t2-products-a	CA_199_2_6671_7.txt	pca 7 CA_115_2_109_7.txt 0-6 CA_91_2_63_7.txt 0-6 6671
+yuan-2026-12-codex-t2-products-a	CA_201_2_6860_7.txt	pca 7 CA_104_2_84_7.txt 7-13 CA_104_2_84_7.txt 7-13 6860
+yuan-2026-12-codex-t2-products-a	CA_202_2_7000_7.txt	pca 7 CA_104_2_84_7.txt 7-13 CA_105_2_86_7.txt 7-13 7000
+yuan-2026-12-codex-t2-products-a	CA_203_2_7140_7.txt	pca 7 CA_105_2_86_7.txt 7-13 CA_105_2_86_7.txt 7-13 7140
+yuan-2026-12-codex-t2-products-a	CA_204_2_7210_7.txt	pca 7 CA_105_2_86_7.txt 7-13 CA_106_2_87_7.txt 7-13 7210
+yuan-2026-12-codex-t2-products-a	CA_205_2_7896_7.txt	pca 7 CA_91_2_63_7.txt 0-6 CA_121_2_128_7.txt 0-6 7896
+yuan-2026-12-codex-t2-products-a	CA_207_2_8000_7.txt	pca 7 CA_93_2_64_7.txt 28-34 CA_121_2_128_7.txt 0-6 8000
+yuan-2026-12-codex-t2-products-a	CA_209_2_8208_7.txt	pca 7 CA_95_2_66_7.txt 49-55 CA_121_2_128_7.txt 0-6 8208
+yuan-2026-12-codex-t2-products-a	CA_210_2_8232_7.txt	pca 7 CA_105_2_86_7.txt 7-13 CA_112_2_100_7.txt 7-13 8232
+yuan-2026-12-codex-t2-products-a	CA_187_2_752_8.txt	pca 8 CA_64_2_9_8.txt 0-7 CA_131_2_85_8.txt 56-63 752
+yuan-2026-12-codex-t2-products-a	CA_193_2_905_8.txt	pca 8 CA_64_2_9_8.txt 0-7 CA_137_2_102_8.txt 72,112,82,92,0,132,102,122 905
+yuan-2026-12-codex-t2-products-a	CA_195_2_913_8.txt	pca 8 CA_64_2_9_8.txt 0-7 CA_139_2_103_8.txt 122,102,72,0,112,82,132,92 913
+yuan-2026-12-codex-t2-products-a	CA_204_2_1135_8.txt	pca 8 CA_64_2_9_8.txt 0-7 CA_148_2_128_8.txt 0-7 1135
+yuan-2026-12-codex-t2-products-a	CA_207_2_1141_8.txt	pca 8 CA_64_2_9_8.txt 0-7 CA_151_2_130_8.txt 7,26,16,56,46,36,66,76 1141
+yuan-2026-12-codex-t2-products-a	CA_232_2_6457_8.txt	pca 8 CA_64_2_9_8.txt 0-7 CA_176_2_727_8.txt 24-31 6457
+yuan-2026-12-codex-t2-products-a	CA_233_2_6474_8.txt	pca 8 CA_64_2_9_8.txt 0-7 CA_177_2_729_8.txt 24-31 6474
+yuan-2026-12-codex-t2-products-a	CA_234_2_6504_8.txt	pca 8 CA_64_2_9_8.txt 0-7 CA_178_2_732_8.txt 24-31 6504
+yuan-2026-12-codex-t2-products-a	CA_235_2_6515_8.txt	pca 8 CA_64_2_9_8.txt 0-7 CA_179_2_733_8.txt 0-7 6515
+yuan-2026-12-codex-t2-products-a	CA_236_2_6521_8.txt	pca 8 CA_180_2_734_8.txt 0-7 CA_64_2_9_8.txt 0-7 6521
+yuan-2026-12-codex-t2-products-a	CA_238_2_6553_8.txt	pca 8 CA_64_2_9_8.txt 0-7 CA_182_2_738_8.txt 86-93 6553
+yuan-2026-12-codex-t2-products-a	CA_239_2_6568_8.txt	pca 8 CA_64_2_9_8.txt 0-7 CA_183_2_740_8.txt 78-85 6568
+yuan-2026-12-codex-t2-products-a	CA_240_2_6624_8.txt	pca 8 CA_121_2_81_8.txt 64-71 CA_127_2_83_8.txt 0-7 6624
+yuan-2026-12-codex-t2-products-a	CA_242_2_6696_8.txt	pca 8 CA_121_2_81_8.txt 64-71 CA_129_2_84_8.txt 24-31 6696
+yuan-2026-12-codex-t2-products-a	CA_247_2_7848_8.txt	pca 8 CA_121_2_81_8.txt 64-71 CA_134_2_98_8.txt 8-15 7848
+yuan-2026-12-codex-t2-products-a	CA_249_2_8048_8.txt	pca 8 CA_120_2_80_8.txt 0-7 CA_137_2_102_8.txt 8-15 8048
+yuan-2026-12-codex-t2-products-a	CA_250_2_8136_8.txt	pca 8 CA_121_2_81_8.txt 64-71 CA_137_2_102_8.txt 8-15 8136
+yuan-2026-12-codex-t2-products-a	CA_260_2_10104_8.txt	pca 8 CA_148_2_128_8.txt 0-7 CA_120_2_80_8.txt 0-7 10104
+yuan-2026-12-codex-t2-products-a	CA_261_2_10215_8.txt	pca 8 CA_121_2_81_8.txt 64-71 CA_148_2_128_8.txt 0-7 10215
+yuan-2026-12-codex-t2-products-a	CA_170_2_109_9.txt	pca 9 CA_81_2_10_9.txt 0-8 CA_98_2_11_9.txt 72,51,14,4,34,55,21,44,65 109
+yuan-2026-12-codex-t2-products-a	CA_241_2_1026_9.txt	pca 9 CA_81_2_10_9.txt 0-8 CA_169_2_104_9.txt 8-16 1026
+yuan-2026-12-codex-t2-products-a	CA_250_2_1307_9.txt	pca 9 CA_81_2_10_9.txt 0-8 CA_178_2_132_9.txt 119,141,97,108,174,0,163,152,130 1307
+yuan-2026-12-codex-t2-products-a	CA_251_2_1317_9.txt	pca 9 CA_81_2_10_9.txt 0-8 CA_179_2_133_9.txt 81,83,0,85,88,82,86,84,87 1317
+yuan-2026-12-codex-t2-products-a	CA_253_2_1334_9.txt	pca 9 CA_81_2_10_9.txt 0-8 CA_181_2_135_9.txt 106,161,150,0,128,172,117,95,139 1334
+yuan-2026-12-codex-t2-products-a	CA_254_2_1344_9.txt	pca 9 CA_81_2_10_9.txt 0-8 CA_182_2_136_9.txt 114,103,147,136,92,125,169,0,158 1344
+yuan-2026-12-codex-t2-products-a	CA_297_2_9792_9.txt	pca 9 CA_81_2_10_9.txt 0-8 CA_225_2_988_9.txt 0-8 9792
+yuan-2026-12-codex-t2-products-a	CA_298_2_9846_9.txt	pca 9 CA_81_2_10_9.txt 0-8 CA_226_2_994_9.txt 0-8 9846
+yuan-2026-12-codex-t2-products-a	CA_299_2_9855_9.txt	pca 9 CA_81_2_10_9.txt 0-8 CA_227_2_995_9.txt 63-71 9855
+yuan-2026-12-codex-t2-products-a	CA_301_2_9936_9.txt	pca 9 CA_229_2_1004_9.txt 54-62 CA_81_2_10_9.txt 0-8 9936
+yuan-2026-12-codex-t2-products-a	CA_305_2_9999_9.txt	pca 9 CA_81_2_10_9.txt 0-8 CA_233_2_1011_9.txt 97-105 9999
+yuan-2026-12-codex-t2-products-a	CA_308_2_10040_9.txt	generalized 9 CA_229_2_1004_9.txt CA_81_2_10_9.txt
+yuan-2026-12-codex-t2-products-a	CA_325_2_13203_9.txt	pca 9 CA_153_2_99_9.txt 0-8 CA_181_2_135_9.txt 18-26 13203
+yuan-2026-12-codex-t2-products-a	CA_326_2_13293_9.txt	pca 9 CA_153_2_99_9.txt 0-8 CA_182_2_136_9.txt 9-17 13293
+yuan-2026-12-codex-t2-products-a	CA_326_2_1994_10.txt	pca 10 CA_220_2_170_10.txt 132,163,208,59,118,146,191,149,177,194 CA_116_2_12_10.txt 78,9,58,50,37,65,91,63,24,104 1994
+yuan-2026-12-codex-t2-products-a	CA_327_2_2004_10.txt	disjoint 10 CA_116_2_12_10.txt 6,35,52,104 0-11 CA_220_2_170_10.txt 200,13,128,212,164 0-140,142-167
+yuan-2026-12-codex-t2-products-a	CA_330_2_2210_10.txt	disjoint 10 CA_120_2_13_10.txt 0-7 0-12 CA_220_2_170_10.txt 13,152 0-169
+yuan-2026-12-codex-t2-products-a	CA_335_2_2236_10.txt	disjoint 10 CA_120_2_13_10.txt 0-7 0-12 CA_225_2_172_10.txt 107,111 0-171
+yuan-2026-12-codex-t2-products-a	CA_346_2_2527_10.txt	pca 10 CA_220_2_170_10.txt 132,163,208,59,118,146,191,149,177,194 CA_136_2_15_10.txt 135,120,0,15,30,45,60,75,90,105 2527
+yuan-2026-12-codex-t2-products-a	CA_351_2_2553_10.txt	pca 10 CA_136_2_15_10.txt 135,120,0,15,30,45,60,75,90,105 CA_225_2_172_10.txt 209,131,182,174,201,166,139,158,123,217 2553
+yuan-2026-12-codex-t2-products-a	CA_354_2_2582_10.txt	pca 10 CA_136_2_15_10.txt 135,120,0,15,30,45,60,75,90,105 CA_228_2_174_10.txt 146,194,222,132,149,191,177,163,208,118 2582
+yuan-2026-12-codex-t2-products-a	CA_355_2_2697_10.txt	pca 10 CA_220_2_170_10.txt 132,163,208,59,118,146,191,149,177,194 CA_145_2_16_10.txt 0-9 2697
+yuan-2026-12-codex-t2-products-a	CA_352_2_1727_11.txt	pca 11 CA_242_2_145_11.txt 10-20 CA_121_2_12_11.txt 0-10 1727
+yuan-2026-12-codex-t2-products-a	CA_356_2_1738_11.txt	pca 11 CA_246_2_146_11.txt 21-31 CA_121_2_12_11.txt 0-10 1738
+yuan-2026-12-codex-t2-products-b	CA_452_2_20405_11.txt	pca 11 CA_342_2_1711_11.txt.gz 0-10 CA_121_2_12_11.txt 0-10 20405
+yuan-2026-12-codex-t2-products-b	CA_453_2_20416_11.txt	pca 11 CA_343_2_1712_11.txt.gz 0-10 CA_121_2_12_11.txt 0-10 20416
+yuan-2026-12-codex-t2-products-b	CA_456_2_20427_11.txt	pca 11 CA_346_2_1713_11.txt.gz 0-10 CA_121_2_12_11.txt 0-10 20427
+yuan-2026-12-codex-t2-products-b	CA_458_2_20438_11.txt	pca 11 CA_121_2_12_11.txt 0-10 CA_348_2_1714_11.txt.gz 44-54 20438
+yuan-2026-12-codex-t2-products-b	CA_462_2_20592_11.txt	pca 11 CA_242_2_145_11.txt 10-20 CA_231_2_143_11.txt 0-10 20592
+yuan-2026-12-codex-t2-products-b	CA_486_2_21170_11.txt	generalized 11 CA_242_2_145_11.txt CA_246_2_146_11.txt
+yuan-2026-12-codex-t2-products-b	CA_521_2_30798_11.txt	generalized 11 CA_342_2_1711_11.txt.gz table/constructions/smolen-2026-11-t2-gaps-pca/CA_181_2_18_11.txt
+yuan-2026-12-codex-t2-products-b	CA_341_2_240_12.txt	disjoint 12 CA_168_2_15_12.txt 0-8 0-14 CA_185_2_16_12.txt 50,80,130 0-15
+yuan-2026-12-codex-t2-products-b	CA_428_2_741_12.txt	disjoint 12 CA_164_2_13_12.txt 12,15-17,19-21 0-12 CA_276_2_57_12.txt 12,32,63,78,121 0-56
+yuan-2026-12-codex-t2-products-b	CA_431_2_798_12.txt	disjoint 12 CA_165_2_14_12.txt 4,27,45,68,132 0-13 CA_276_2_57_12.txt 12,32,63,78,121 0-56
+yuan-2026-12-codex-t2-products-b	CA_444_2_1582_12.txt	disjoint 12 CA_144_2_7_12.txt 0,14,44,59,82,102,112,123,141 0-6 CA_312_2_226_12.txt 151,156,162 0-225
+yuan-2026-12-codex-t2-products-b	CA_465_2_3150_12.txt	pca 12 CA_312_2_226_12.txt 178,220,192,206,276,234,96,290,248,262,164,304 CA_165_2_14_12.txt 117,79,41,3,134,96,58,20,151,113,75,37 3150
+yuan-2026-12-codex-t2-products-b	CA_468_2_3390_12.txt	disjoint 12 CA_168_2_15_12.txt 0-8 0-14 CA_312_2_226_12.txt 151,156,162 0-225
+yuan-2026-12-codex-t2-products-b	CA_485_2_3609_12.txt	pca 12 CA_312_2_226_12.txt 178,220,192,206,276,234,96,290,248,262,164,304 CA_185_2_16_12.txt 143,157,2,16,30,44,58,72,86,0,114,129 3609
+yuan-2026-12-codex-t2-products-b	CA_491_2_3616_12.txt	disjoint 12 CA_185_2_16_12.txt 50,80,130 0-15 CA_312_2_226_12.txt 151,156,162 0-225
+yuan-2026-12-codex-t2-products-b	CA_499_2_4061_12.txt	pca 12 CA_312_2_226_12.txt 178,220,192,206,276,234,96,290,248,262,164,304 CA_199_2_18_12.txt 0,12,30,48,66,84,102,120,138,156,174,192 4061
+yuan-2026-12-codex-t2-products-b	CA_510_2_4287_12.txt	pca 12 CA_312_2_226_12.txt 178,220,192,206,276,234,96,290,248,262,164,304 CA_210_2_19_12.txt 0,95,114,133,152,171,190,209,19,38,57,76 4287
+yuan-2026-12-codex-t2-products-b	CA_521_2_4513_12.txt	pca 12 CA_312_2_226_12.txt 178,220,192,206,276,234,96,290,248,262,164,304 CA_221_2_20_12.txt 0-11 4513
+yuan-2026-12-codex-t2-products-b	CA_457_2_437_13.txt	pca 13 CA_169_2_14_13.txt 0-12 CA_301_2_32_13.txt 31,63,95,127,159,191,223,255-260 437
+yuan-2026-12-codex-t2-products-b	CA_465_2_450_13.txt	pca 13 CA_169_2_14_13.txt 0-12 CA_309_2_33_13.txt 0,33,66,99,132,165,198,231,264-268 450
+yuan-2026-12-codex-t2-products-b	CA_496_2_2743_13.txt	pca 13 CA_340_2_197_13.txt 90-102 CA_169_2_14_13.txt 0-12 2743
+yuan-2026-12-codex-t2-products-b	CA_533_2_3510_13.txt	pca 13 CA_377_2_252_13.txt 13-25 CA_169_2_14_13.txt 0-12 3510
+yuan-2026-12-codex-t2-products-b	CA_579_2_4528_13.txt	pca 13 CA_169_2_14_13.txt 0-12 CA_423_2_326_13.txt 12,29,46,63,80,97,114,131,148,165,182,199,216 4528
+yuan-2026-12-codex-t2-products-c	CA_582_2_4541_13.txt	pca 13 CA_169_2_14_13.txt 0-12 CA_426_2_327_13.txt 12,172,104,121,53,19,155,70,206,87,36,138,189 4541
+yuan-2026-12-codex-t2-products-c	CA_590_2_4779_13.txt	pca 13 CA_169_2_14_13.txt 0-12 CA_434_2_344_13.txt 12,336,9,5,11,1,4,6,10,2,7,8,3 4779
+yuan-2026-12-codex-t2-products-c	CA_591_2_4791_13.txt	pca 13 CA_169_2_14_13.txt 0-12 CA_435_2_345_13.txt 0-12 4791
+yuan-2026-12-codex-t2-products-c	CA_525_2_304_16.txt	pca 16 CA_256_2_17_16.txt 0-15 CA_285_2_18_16.txt 48,252,220,187,155,122,89,56,23,277,245,212,180,147,114,81 304
+yuan-2026-12-codex-t2-products-c	CA_765_2_5072_16.txt	pca 16 CA_285_2_18_16.txt 185-200 CA_496_2_288_16.txt 0-15 5072
+yuan-2026-12-codex-t2-products-c	CA_790_2_6081_16.txt	pca 16 CA_256_2_17_16.txt 0-15 CA_550_2_362_16.txt 272-287 6081
+yuan-2026-12-codex-t2-products-c	CA_625_2_361_17.txt	pca 17 CA_353_2_21_17.txt 266,20,301,41,23,176,291,273,312,328,282,277,12-14,3,17 CA_289_2_18_17.txt 0-16 361
+yuan-2026-12-codex-t2-products-c	CA_861_2_5831_17.txt	pca 17 CA_289_2_18_17.txt 0-16 CA_589_2_325_17.txt 321-337 5831
+yuan-2026-12-codex-t2-products-c	CA_969_2_1096_18.txt	pca 18 CA_357_2_20_18.txt 323,286,249,212,175,138,101,64,27,351,314,277,240,203,166,129,92,55 CA_630_2_57_18.txt 95-112 1096
+yuan-2026-12-codex-t2-products-c	CA_1449_2_1354_22.txt	pca 22 CA_525_2_24_22.txt 229,300,71,371,142,442,213,513,284,55,355,126,426,197,497,268,39,339,110,410,181,481 CA_946_2_57_22.txt 0,57,114,171,228,285,342,399,456,513,570,627,684,741,798,855-861 1354
+yuan-2026-12-codex-t2-products-c	CA_1502_2_1157_23.txt	pca 23 CA_529_2_24_23.txt 0-22 CA_996_2_49_23.txt 728-750 1157
+yuan-2026-12-codex-t2-products-c	CA_1506_2_1177_23.txt	pca 23 CA_529_2_24_23.txt 0-22 CA_1000_2_50_23.txt 843-865 1177
+yuan-2026-12-codex-t2-products-c	CA_1513_2_1201_23.txt	pca 23 CA_529_2_24_23.txt 0-22 CA_1007_2_51_23.txt 776-798 1201
+yuan-2026-12-codex-t2-products-c	CA_1525_2_1378_23.txt	pca 23 CA_529_2_24_23.txt 0-22 CA_1019_2_58_23.txt 57,115,173,231,289,347,405,463,521,579,637,695,753,811,869,927-934 1378
